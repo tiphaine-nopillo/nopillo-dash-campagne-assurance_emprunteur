@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "Suivi du lancement cross-sell Assurance Emprunteur",
-  "generated_at": "2026-12-07T16:49:51.549539+00:00",
+  "generated_at": "2026-12-08T05:36:19.984871+00:00",
   "collected": true,
   "primary_axis": "cohort",
   "primary_kpi": "engaged",
@@ -192,15 +192,15 @@
    "activated_v1": 203
   },
   "global": {
-   "activated": 775,
+   "activated": 776,
    "meet": 237,
-   "deal": 643,
+   "deal": 644,
    "both": 105,
    "campagne": 335,
-   "hors_campagne": 440,
+   "hors_campagne": 441,
    "campagne_hors_global": 0,
    "par_createur": {
-    "Simulation produit · n8n": 553,
+    "Simulation produit · n8n": 554,
     "Team AE · Clara Baekelandt": 32,
     "Team AE · Mathieu d'Ornellas": 23,
     "Team AE · Lilian Maudet": 20,
@@ -216,13 +216,13 @@
     "Workflow HubSpot · RDV sans simu": 9
    },
    "par_createur_hors": {
-    "Simulation produit · n8n": 401,
+    "Simulation produit · n8n": 402,
     "Marc Chevalier · CGP": 4,
     "Team AE · Clara Baekelandt": 3,
+    "Workflow HubSpot · RDV sans simu": 1,
     "Autre utilisateur": 1,
     "Team AE · Lilian Maudet": 1,
-    "Team AE · Mathieu d'Ornellas": 1,
-    "Workflow HubSpot · RDV sans simu": 1
+    "Team AE · Mathieu d'Ornellas": 1
    },
    "rdv_seul_camp": 104,
    "rdv_seul_hors": 28,
@@ -371,7 +371,7 @@
     {
      "periode": "2026-12-07",
      "campagne": 1,
-     "hors": 2
+     "hors": 3
     }
    ],
    "par_jour": [
@@ -998,13 +998,13 @@
     {
      "periode": "2026-12-07",
      "campagne": 1,
-     "hors": 2
+     "hors": 3
     }
    ],
    "par_phase": [
     {
      "phase": "simulation_started",
-     "transactions": 113
+     "transactions": 114
     },
     {
      "phase": "simulation_completed",
@@ -1258,7 +1258,7 @@
     }
    },
    "sync_stale": false,
-   "last_sync": "2026-12-07T16:00:20.723000+00:00"
+   "last_sync": "2026-12-07T18:00:21.352000+00:00"
   }
  },
  "cohorts": [
@@ -1638,7 +1638,7 @@
      "opens_emails": 539,
      "clicks_emails": 7,
      "opens_frozen": true,
-     "replies_non_fiable": 181,
+     "replies_non_fiable": 182,
      "meetings": 55,
      "deals_ae": 48,
      "engaged": 80,
@@ -1808,7 +1808,7 @@
      "status": "TERMINE",
      "sent": 1728,
      "bounced": 2,
-     "opens": 503,
+     "opens": 504,
      "clicks": 40,
      "opens_emails": 840,
      "clicks_emails": 33,
