@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "Suivi du lancement cross-sell Assurance Emprunteur",
-  "generated_at": "2026-12-09T04:04:32.586129+00:00",
+  "generated_at": "2026-12-09T18:48:15.136137+00:00",
   "collected": true,
   "primary_axis": "cohort",
   "primary_kpi": "engaged",
@@ -192,15 +192,15 @@
    "activated_v1": 204
   },
   "global": {
-   "activated": 783,
-   "meet": 241,
-   "deal": 650,
+   "activated": 788,
+   "meet": 242,
+   "deal": 654,
    "both": 108,
    "campagne": 336,
-   "hors_campagne": 447,
+   "hors_campagne": 452,
    "campagne_hors_global": 0,
    "par_createur": {
-    "Simulation produit · n8n": 560,
+    "Simulation produit · n8n": 564,
     "Team AE · Clara Baekelandt": 32,
     "Team AE · Mathieu d'Ornellas": 23,
     "Team AE · Lilian Maudet": 20,
@@ -216,23 +216,23 @@
     "Workflow HubSpot · RDV sans simu": 9
    },
    "par_createur_hors": {
-    "Simulation produit · n8n": 407,
+    "Simulation produit · n8n": 411,
     "Marc Chevalier · CGP": 4,
     "Team AE · Clara Baekelandt": 3,
     "Autre utilisateur": 1,
-    "Workflow HubSpot · RDV sans simu": 1,
     "Team AE · Mathieu d'Ornellas": 1,
-    "Team AE · Lilian Maudet": 1
+    "Team AE · Lilian Maudet": 1,
+    "Workflow HubSpot · RDV sans simu": 1
    },
    "rdv_seul_camp": 104,
-   "rdv_seul_hors": 29,
+   "rdv_seul_hors": 30,
    "rdv_origine": {
     "Lien roundrobin AE · ciblé par la campagne": 164,
     "Lien roundrobin AE · hors campagne": 36,
     "signature_rdv": 19,
     "Posé par la Team AE · contact ciblé": 14,
+    "signature": 4,
     "nps": 3,
-    "signature": 3,
     "Posé par la Team AE · hors campagne": 2
    },
    "rdv_origine_camp": {
@@ -243,8 +243,8 @@
    "rdv_origine_hors": {
     "Lien roundrobin AE · hors campagne": 36,
     "signature_rdv": 6,
+    "signature": 4,
     "nps": 3,
-    "signature": 3,
     "Posé par la Team AE · hors campagne": 2
    },
    "par_semaine": [
@@ -300,8 +300,8 @@
     },
     {
      "periode": "2026-08-31",
-     "campagne": 17,
-     "hors": 15
+     "campagne": 18,
+     "hors": 14
     },
     {
      "periode": "2026-09-07",
@@ -336,7 +336,7 @@
     {
      "periode": "2026-10-19",
      "campagne": 6,
-     "hors": 17
+     "hors": 18
     },
     {
      "periode": "2026-10-26",
@@ -360,7 +360,7 @@
     },
     {
      "periode": "2026-11-23",
-     "campagne": 4,
+     "campagne": 3,
      "hors": 47
     },
     {
@@ -371,7 +371,7 @@
     {
      "periode": "2026-12-07",
      "campagne": 2,
-     "hors": 9
+     "hors": 14
     }
    ],
    "par_jour": [
@@ -507,8 +507,8 @@
     },
     {
      "periode": "2026-08-31",
-     "campagne": 1,
-     "hors": 4
+     "campagne": 2,
+     "hors": 3
     },
     {
      "periode": "2026-09-01",
@@ -773,7 +773,7 @@
     {
      "periode": "2026-10-23",
      "campagne": 0,
-     "hors": 1
+     "hors": 2
     },
     {
      "periode": "2026-10-24",
@@ -932,7 +932,7 @@
     },
     {
      "periode": "2026-11-24",
-     "campagne": 3,
+     "campagne": 2,
      "hors": 20
     },
     {
@@ -1003,25 +1003,30 @@
     {
      "periode": "2026-12-08",
      "campagne": 1,
+     "hors": 5
+    },
+    {
+     "periode": "2026-12-09",
+     "campagne": 0,
      "hors": 4
     }
    ],
    "par_phase": [
     {
      "phase": "simulation_started",
-     "transactions": 107
+     "transactions": 97
     },
     {
      "phase": "simulation_completed",
-     "transactions": 86
+     "transactions": 87
     },
     {
      "phase": "simulation_ready",
-     "transactions": 25
+     "transactions": 23
     },
     {
      "phase": "offer_viewed",
-     "transactions": 17
+     "transactions": 18
     },
     {
      "phase": "offer_accepted",
@@ -1029,7 +1034,7 @@
     },
     {
      "phase": "process_started",
-     "transactions": 17
+     "transactions": 19
     },
     {
      "phase": "process_completed",
@@ -1041,15 +1046,15 @@
     },
     {
      "phase": "optimization_declined",
-     "transactions": 459
+     "transactions": 473
     }
    ]
   },
   "motifs": {
    "rdv_seul": 104,
    "rdv_et_simu": 87,
-   "simu_seule_etapes": 133,
-   "simu_seule_pipe": 12
+   "simu_seule_etapes": 134,
+   "simu_seule_pipe": 11
   },
   "relanced": 1070,
   "process": 22,
@@ -1263,7 +1268,7 @@
     }
    },
    "sync_stale": false,
-   "last_sync": "2026-12-08T15:00:23.592000+00:00"
+   "last_sync": "2026-12-09T18:00:22.287000+00:00"
   }
  },
  "cohorts": [
@@ -1643,7 +1648,7 @@
      "opens_emails": 539,
      "clicks_emails": 7,
      "opens_frozen": true,
-     "replies_non_fiable": 183,
+     "replies_non_fiable": 184,
      "meetings": 56,
      "deals_ae": 48,
      "engaged": 80,
@@ -1813,7 +1818,7 @@
      "status": "TERMINE",
      "sent": 1728,
      "bounced": 2,
-     "opens": 504,
+     "opens": 505,
      "clicks": 40,
      "opens_emails": 840,
      "clicks_emails": 33,
