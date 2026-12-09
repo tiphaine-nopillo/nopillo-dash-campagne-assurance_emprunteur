@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "Suivi du lancement cross-sell Assurance Emprunteur",
-  "generated_at": "2026-12-08T18:01:48.247932+00:00",
+  "generated_at": "2026-12-09T04:04:32.586129+00:00",
   "collected": true,
   "primary_axis": "cohort",
   "primary_kpi": "engaged",
@@ -177,30 +177,30 @@
  "dedup": {
   "contacts": 2075,
   "activation": {
-   "meet": 190,
-   "deal": 230,
-   "both": 86,
+   "meet": 191,
+   "deal": 232,
+   "both": 87,
    "meet_only": 104,
-   "deal_only": 144,
-   "activated": 334,
-   "deal_auto": 151,
+   "deal_only": 145,
+   "activated": 336,
+   "deal_auto": 153,
    "deal_manual": 79,
    "deal_only_manual": 17,
-   "sum_cells": 335,
+   "sum_cells": 337,
    "overlap": 1,
    "activated_v2": 132,
-   "activated_v1": 202
+   "activated_v1": 204
   },
   "global": {
-   "activated": 781,
-   "meet": 239,
-   "deal": 648,
-   "both": 106,
-   "campagne": 334,
+   "activated": 783,
+   "meet": 241,
+   "deal": 650,
+   "both": 108,
+   "campagne": 336,
    "hors_campagne": 447,
    "campagne_hors_global": 0,
    "par_createur": {
-    "Simulation produit · n8n": 558,
+    "Simulation produit · n8n": 560,
     "Team AE · Clara Baekelandt": 32,
     "Team AE · Mathieu d'Ornellas": 23,
     "Team AE · Lilian Maudet": 20,
@@ -209,7 +209,7 @@
     "Autre utilisateur": 1
    },
    "par_createur_camp": {
-    "Simulation produit · n8n": 151,
+    "Simulation produit · n8n": 153,
     "Team AE · Clara Baekelandt": 29,
     "Team AE · Mathieu d'Ornellas": 22,
     "Team AE · Lilian Maudet": 19,
@@ -219,15 +219,15 @@
     "Simulation produit · n8n": 407,
     "Marc Chevalier · CGP": 4,
     "Team AE · Clara Baekelandt": 3,
-    "Team AE · Lilian Maudet": 1,
-    "Team AE · Mathieu d'Ornellas": 1,
     "Autre utilisateur": 1,
-    "Workflow HubSpot · RDV sans simu": 1
+    "Workflow HubSpot · RDV sans simu": 1,
+    "Team AE · Mathieu d'Ornellas": 1,
+    "Team AE · Lilian Maudet": 1
    },
    "rdv_seul_camp": 104,
    "rdv_seul_hors": 29,
    "rdv_origine": {
-    "Lien roundrobin AE · ciblé par la campagne": 162,
+    "Lien roundrobin AE · ciblé par la campagne": 164,
     "Lien roundrobin AE · hors campagne": 36,
     "signature_rdv": 19,
     "Posé par la Team AE · contact ciblé": 14,
@@ -236,13 +236,13 @@
     "Posé par la Team AE · hors campagne": 2
    },
    "rdv_origine_camp": {
-    "Lien roundrobin AE · ciblé par la campagne": 162,
+    "Lien roundrobin AE · ciblé par la campagne": 164,
     "Posé par la Team AE · contact ciblé": 14,
-    "signature_rdv": 14
+    "signature_rdv": 13
    },
    "rdv_origine_hors": {
     "Lien roundrobin AE · hors campagne": 36,
-    "signature_rdv": 5,
+    "signature_rdv": 6,
     "nps": 3,
     "signature": 3,
     "Posé par la Team AE · hors campagne": 2
@@ -316,7 +316,7 @@
     {
      "periode": "2026-09-21",
      "campagne": 37,
-     "hors": 29
+     "hors": 30
     },
     {
      "periode": "2026-09-28",
@@ -345,8 +345,8 @@
     },
     {
      "periode": "2026-11-02",
-     "campagne": 10,
-     "hors": 53
+     "campagne": 12,
+     "hors": 54
     },
     {
      "periode": "2026-11-09",
@@ -356,7 +356,7 @@
     {
      "periode": "2026-11-16",
      "campagne": 7,
-     "hors": 47
+     "hors": 46
     },
     {
      "periode": "2026-11-23",
@@ -366,7 +366,7 @@
     {
      "periode": "2026-11-30",
      "campagne": 1,
-     "hors": 27
+     "hors": 26
     },
     {
      "periode": "2026-12-07",
@@ -618,7 +618,7 @@
     {
      "periode": "2026-09-22",
      "campagne": 6,
-     "hors": 6
+     "hors": 7
     },
     {
      "periode": "2026-09-23",
@@ -832,13 +832,13 @@
     },
     {
      "periode": "2026-11-04",
-     "campagne": 1,
+     "campagne": 2,
      "hors": 5
     },
     {
      "periode": "2026-11-05",
      "campagne": 1,
-     "hors": 3
+     "hors": 4
     },
     {
      "periode": "2026-11-06",
@@ -847,7 +847,7 @@
     },
     {
      "periode": "2026-11-07",
-     "campagne": 1,
+     "campagne": 2,
      "hors": 7
     },
     {
@@ -903,7 +903,7 @@
     {
      "periode": "2026-11-18",
      "campagne": 1,
-     "hors": 7
+     "hors": 6
     },
     {
      "periode": "2026-11-19",
@@ -983,7 +983,7 @@
     {
      "periode": "2026-12-04",
      "campagne": 0,
-     "hors": 2
+     "hors": 1
     },
     {
      "periode": "2026-12-05",
@@ -1041,22 +1041,22 @@
     },
     {
      "phase": "optimization_declined",
-     "transactions": 457
+     "transactions": 459
     }
    ]
   },
   "motifs": {
    "rdv_seul": 104,
-   "rdv_et_simu": 86,
-   "simu_seule_etapes": 132,
+   "rdv_et_simu": 87,
+   "simu_seule_etapes": 133,
    "simu_seule_pipe": 12
   },
   "relanced": 1070,
   "process": 22,
   "attribution": {
    "marketing": {
-    "total": 301,
-    "simulation": 194,
+    "total": 303,
+    "simulation": 196,
     "reponse": 5,
     "rdv_public": 102
    },
@@ -1153,8 +1153,8 @@
     },
     "14951": {
      "marketing": {
-      "total": 118,
-      "simulation": 87,
+      "total": 120,
+      "simulation": 89,
       "reponse": 0,
       "rdv_public": 31
      },
@@ -1169,8 +1169,8 @@
    "par_vague": {
     "v1": {
      "marketing": {
-      "total": 196,
-      "simulation": 123,
+      "total": 198,
+      "simulation": 125,
       "reponse": 1,
       "rdv_public": 72
      },
@@ -1197,10 +1197,10 @@
     }
    },
    "qualification": {
-    "certain": 319,
+    "certain": 321,
     "attente": 16,
     "certain_rdv_client": 102,
-    "certain_parcours": 194,
+    "certain_parcours": 196,
     "certain_rdv_sales": 23,
     "attente_carte_seule": 16,
     "par_cellule": {
@@ -1253,10 +1253,10 @@
       "attente_carte_seule": 0
      },
      "14951": {
-      "certain": 118,
+      "certain": 120,
       "attente": 0,
       "certain_rdv_client": 31,
-      "certain_parcours": 87,
+      "certain_parcours": 89,
       "certain_rdv_sales": 0,
       "attente_carte_seule": 0
      }
@@ -1819,25 +1819,25 @@
      "clicks_emails": 33,
      "opens_frozen": false,
      "replies_non_fiable": 186,
-     "meetings": 48,
-     "deals_ae": 95,
-     "engaged": 118,
+     "meetings": 49,
+     "deals_ae": 97,
+     "engaged": 120,
      "split": {
-      "both": 25,
+      "both": 26,
       "meet_only": 23,
-      "deal_only": 70,
-      "engaged": 118,
-      "deal_n8n": 76,
+      "deal_only": 71,
+      "engaged": 120,
+      "deal_n8n": 78,
       "deal_manual": 19,
       "deal_only_manual": 2,
       "relanced": 0,
       "engaged_v2": 0,
-      "engaged_v1": 118,
-      "marketing": 118,
+      "engaged_v1": 120,
+      "marketing": 120,
       "sales": 0,
       "non_attribuable": 0,
-      "simule": 87,
-      "certain": 118,
+      "simule": 89,
+      "certain": 120,
       "attente": 0,
       "process": 7
      },
@@ -1878,23 +1878,23 @@
       {
        "owner_id": "75453551",
        "owner": "Lilian Maudet",
-       "meetings": 22
+       "meetings": 23
       }
      ]
     }
    ],
    "activation": {
-    "meet": 48,
-    "deal": 95,
-    "both": 25,
+    "meet": 49,
+    "deal": 97,
+    "both": 26,
     "meet_only": 23,
-    "deal_only": 70,
-    "activated": 118,
-    "deal_auto": 76,
+    "deal_only": 71,
+    "activated": 120,
+    "deal_auto": 78,
     "deal_manual": 19,
     "deal_only_manual": 2,
     "activated_v2": 0,
-    "activated_v1": 118,
+    "activated_v1": 120,
     "relanced": 0,
     "process": 7
    },
