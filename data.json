@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "Suivi du lancement cross-sell Assurance Emprunteur",
-  "generated_at": "2026-12-09T18:48:15.136137+00:00",
+  "generated_at": "2026-12-10T08:10:46.465692+00:00",
   "collected": true,
   "primary_axis": "cohort",
   "primary_kpi": "engaged",
@@ -192,15 +192,15 @@
    "activated_v1": 204
   },
   "global": {
-   "activated": 788,
+   "activated": 790,
    "meet": 242,
-   "deal": 654,
+   "deal": 656,
    "both": 108,
    "campagne": 336,
-   "hors_campagne": 452,
+   "hors_campagne": 454,
    "campagne_hors_global": 0,
    "par_createur": {
-    "Simulation produit · n8n": 564,
+    "Simulation produit · n8n": 566,
     "Team AE · Clara Baekelandt": 32,
     "Team AE · Mathieu d'Ornellas": 23,
     "Team AE · Lilian Maudet": 20,
@@ -216,13 +216,13 @@
     "Workflow HubSpot · RDV sans simu": 9
    },
    "par_createur_hors": {
-    "Simulation produit · n8n": 411,
+    "Simulation produit · n8n": 413,
     "Marc Chevalier · CGP": 4,
     "Team AE · Clara Baekelandt": 3,
-    "Autre utilisateur": 1,
     "Team AE · Mathieu d'Ornellas": 1,
-    "Team AE · Lilian Maudet": 1,
-    "Workflow HubSpot · RDV sans simu": 1
+    "Workflow HubSpot · RDV sans simu": 1,
+    "Autre utilisateur": 1,
+    "Team AE · Lilian Maudet": 1
    },
    "rdv_seul_camp": 104,
    "rdv_seul_hors": 30,
@@ -311,7 +311,7 @@
     {
      "periode": "2026-09-14",
      "campagne": 72,
-     "hors": 22
+     "hors": 23
     },
     {
      "periode": "2026-09-21",
@@ -371,7 +371,7 @@
     {
      "periode": "2026-12-07",
      "campagne": 2,
-     "hors": 14
+     "hors": 15
     }
    ],
    "par_jour": [
@@ -578,7 +578,7 @@
     {
      "periode": "2026-09-14",
      "campagne": 6,
-     "hors": 3
+     "hors": 4
     },
     {
      "periode": "2026-09-15",
@@ -1008,13 +1008,13 @@
     {
      "periode": "2026-12-09",
      "campagne": 0,
-     "hors": 4
+     "hors": 5
     }
    ],
    "par_phase": [
     {
      "phase": "simulation_started",
-     "transactions": 97
+     "transactions": 98
     },
     {
      "phase": "simulation_completed",
@@ -1046,7 +1046,7 @@
     },
     {
      "phase": "optimization_declined",
-     "transactions": 473
+     "transactions": 474
     }
    ]
   },
@@ -1268,7 +1268,7 @@
     }
    },
    "sync_stale": false,
-   "last_sync": "2026-12-09T18:00:22.287000+00:00"
+   "last_sync": "2026-12-10T07:00:26.301000+00:00"
   }
  },
  "cohorts": [
