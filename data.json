@@ -1,7 +1,7 @@
 {
  "meta": {
   "campaign": "Suivi du lancement cross-sell Assurance Emprunteur",
-  "generated_at": "2026-12-10T08:10:46.465692+00:00",
+  "generated_at": "2026-12-11T02:30:16.102747+00:00",
   "collected": true,
   "primary_axis": "cohort",
   "primary_kpi": "engaged",
@@ -177,30 +177,30 @@
  "dedup": {
   "contacts": 2075,
   "activation": {
-   "meet": 191,
-   "deal": 232,
-   "both": 87,
-   "meet_only": 104,
+   "meet": 193,
+   "deal": 233,
+   "both": 88,
+   "meet_only": 105,
    "deal_only": 145,
-   "activated": 336,
-   "deal_auto": 153,
+   "activated": 338,
+   "deal_auto": 154,
    "deal_manual": 79,
    "deal_only_manual": 17,
-   "sum_cells": 337,
+   "sum_cells": 339,
    "overlap": 1,
-   "activated_v2": 132,
+   "activated_v2": 134,
    "activated_v1": 204
   },
   "global": {
-   "activated": 790,
-   "meet": 242,
-   "deal": 656,
-   "both": 108,
-   "campagne": 336,
-   "hors_campagne": 454,
+   "activated": 797,
+   "meet": 245,
+   "deal": 661,
+   "both": 109,
+   "campagne": 338,
+   "hors_campagne": 459,
    "campagne_hors_global": 0,
    "par_createur": {
-    "Simulation produit · n8n": 566,
+    "Simulation produit · n8n": 571,
     "Team AE · Clara Baekelandt": 32,
     "Team AE · Mathieu d'Ornellas": 23,
     "Team AE · Lilian Maudet": 20,
@@ -209,39 +209,40 @@
     "Autre utilisateur": 1
    },
    "par_createur_camp": {
-    "Simulation produit · n8n": 153,
+    "Simulation produit · n8n": 154,
     "Team AE · Clara Baekelandt": 29,
     "Team AE · Mathieu d'Ornellas": 22,
     "Team AE · Lilian Maudet": 19,
     "Workflow HubSpot · RDV sans simu": 9
    },
    "par_createur_hors": {
-    "Simulation produit · n8n": 413,
+    "Simulation produit · n8n": 417,
     "Marc Chevalier · CGP": 4,
     "Team AE · Clara Baekelandt": 3,
-    "Team AE · Mathieu d'Ornellas": 1,
-    "Workflow HubSpot · RDV sans simu": 1,
+    "Team AE · Lilian Maudet": 1,
     "Autre utilisateur": 1,
-    "Team AE · Lilian Maudet": 1
+    "Workflow HubSpot · RDV sans simu": 1,
+    "Team AE · Mathieu d'Ornellas": 1
    },
-   "rdv_seul_camp": 104,
-   "rdv_seul_hors": 30,
+   "rdv_seul_camp": 105,
+   "rdv_seul_hors": 31,
    "rdv_origine": {
-    "Lien roundrobin AE · ciblé par la campagne": 164,
-    "Lien roundrobin AE · hors campagne": 36,
+    "Lien roundrobin AE · ciblé par la campagne": 165,
+    "Lien roundrobin AE · hors campagne": 37,
     "signature_rdv": 19,
     "Posé par la Team AE · contact ciblé": 14,
+    "nps": 4,
     "signature": 4,
-    "nps": 3,
     "Posé par la Team AE · hors campagne": 2
    },
    "rdv_origine_camp": {
-    "Lien roundrobin AE · ciblé par la campagne": 164,
+    "Lien roundrobin AE · ciblé par la campagne": 165,
     "Posé par la Team AE · contact ciblé": 14,
-    "signature_rdv": 13
+    "signature_rdv": 13,
+    "nps": 1
    },
    "rdv_origine_hors": {
-    "Lien roundrobin AE · hors campagne": 36,
+    "Lien roundrobin AE · hors campagne": 37,
     "signature_rdv": 6,
     "signature": 4,
     "nps": 3,
@@ -326,7 +327,7 @@
     {
      "periode": "2026-10-05",
      "campagne": 11,
-     "hors": 28
+     "hors": 29
     },
     {
      "periode": "2026-10-12",
@@ -370,8 +371,8 @@
     },
     {
      "periode": "2026-12-07",
-     "campagne": 2,
-     "hors": 15
+     "campagne": 4,
+     "hors": 19
     }
    ],
    "par_jour": [
@@ -688,7 +689,7 @@
     {
      "periode": "2026-10-06",
      "campagne": 6,
-     "hors": 7
+     "hors": 8
     },
     {
      "periode": "2026-10-07",
@@ -1009,24 +1010,29 @@
      "periode": "2026-12-09",
      "campagne": 0,
      "hors": 5
+    },
+    {
+     "periode": "2026-12-10",
+     "campagne": 2,
+     "hors": 4
     }
    ],
    "par_phase": [
     {
      "phase": "simulation_started",
-     "transactions": 98
+     "transactions": 102
     },
     {
      "phase": "simulation_completed",
-     "transactions": 87
+     "transactions": 82
     },
     {
      "phase": "simulation_ready",
-     "transactions": 23
+     "transactions": 24
     },
     {
      "phase": "offer_viewed",
-     "transactions": 18
+     "transactions": 19
     },
     {
      "phase": "offer_accepted",
@@ -1042,17 +1048,17 @@
     },
     {
      "phase": "optimization_activated",
-     "transactions": 53
+     "transactions": 55
     },
     {
      "phase": "optimization_declined",
-     "transactions": 474
+     "transactions": 478
     }
    ]
   },
   "motifs": {
-   "rdv_seul": 104,
-   "rdv_et_simu": 87,
+   "rdv_seul": 105,
+   "rdv_et_simu": 88,
    "simu_seule_etapes": 134,
    "simu_seule_pipe": 11
   },
@@ -1060,13 +1066,13 @@
   "process": 22,
   "attribution": {
    "marketing": {
-    "total": 303,
-    "simulation": 196,
+    "total": 304,
+    "simulation": 197,
     "reponse": 5,
     "rdv_public": 102
    },
    "sales": {
-    "total": 34
+    "total": 35
    },
    "non_attribuable": {
     "total": 0
@@ -1116,8 +1122,8 @@
     },
     "14337": {
      "marketing": {
-      "total": 13,
-      "simulation": 8,
+      "total": 14,
+      "simulation": 9,
       "reponse": 1,
       "rdv_public": 4
      },
@@ -1150,7 +1156,7 @@
       "rdv_public": 6
      },
      "sales": {
-      "total": 3
+      "total": 4
      },
      "non_attribuable": {
       "total": 0
@@ -1188,13 +1194,13 @@
     },
     "v2": {
      "marketing": {
-      "total": 105,
-      "simulation": 71,
+      "total": 106,
+      "simulation": 72,
       "reponse": 4,
       "rdv_public": 30
      },
      "sales": {
-      "total": 27
+      "total": 28
      },
      "non_attribuable": {
       "total": 0
@@ -1202,11 +1208,11 @@
     }
    },
    "qualification": {
-    "certain": 321,
+    "certain": 323,
     "attente": 16,
     "certain_rdv_client": 102,
-    "certain_parcours": 196,
-    "certain_rdv_sales": 23,
+    "certain_parcours": 197,
+    "certain_rdv_sales": 24,
     "attente_carte_seule": 16,
     "par_cellule": {
      "14319": {
@@ -1234,10 +1240,10 @@
       "attente_carte_seule": 1
      },
      "14337": {
-      "certain": 14,
+      "certain": 15,
       "attente": 0,
       "certain_rdv_client": 4,
-      "certain_parcours": 8,
+      "certain_parcours": 9,
       "certain_rdv_sales": 2,
       "attente_carte_seule": 0
      },
@@ -1250,11 +1256,11 @@
       "attente_carte_seule": 3
      },
      "14413": {
-      "certain": 29,
+      "certain": 30,
       "attente": 0,
       "certain_rdv_client": 6,
       "certain_parcours": 20,
-      "certain_rdv_sales": 3,
+      "certain_rdv_sales": 4,
       "attente_carte_seule": 0
      },
      "14951": {
@@ -1268,7 +1274,7 @@
     }
    },
    "sync_stale": false,
-   "last_sync": "2026-12-10T07:00:26.301000+00:00"
+   "last_sync": "2026-12-10T18:00:24.902000+00:00"
   }
  },
  "cohorts": [
@@ -1534,24 +1540,24 @@
      "opens_frozen": true,
      "replies_non_fiable": 18,
      "meetings": 10,
-     "deals_ae": 10,
-     "engaged": 14,
+     "deals_ae": 11,
+     "engaged": 15,
      "split": {
       "both": 6,
       "meet_only": 4,
-      "deal_only": 4,
-      "engaged": 14,
-      "deal_n8n": 6,
+      "deal_only": 5,
+      "engaged": 15,
+      "deal_n8n": 7,
       "deal_manual": 4,
       "deal_only_manual": 0,
       "relanced": 33,
-      "engaged_v2": 1,
+      "engaged_v2": 2,
       "engaged_v1": 13,
-      "marketing": 13,
+      "marketing": 14,
       "sales": 1,
       "non_attribuable": 0,
-      "simule": 8,
-      "certain": 14,
+      "simule": 9,
+      "certain": 15,
       "attente": 0,
       "process": 0
      },
@@ -1606,15 +1612,15 @@
    ],
    "activation": {
     "meet": 69,
-    "deal": 68,
+    "deal": 69,
     "both": 29,
     "meet_only": 40,
-    "deal_only": 39,
-    "activated": 108,
-    "deal_auto": 38,
+    "deal_only": 40,
+    "activated": 109,
+    "deal_auto": 39,
     "deal_manual": 30,
     "deal_only_manual": 9,
-    "activated_v2": 47,
+    "activated_v2": 48,
     "activated_v1": 61,
     "relanced": 413,
     "process": 8
@@ -1721,26 +1727,26 @@
      "opens_emails": 158,
      "clicks_emails": 5,
      "opens_frozen": true,
-     "replies_non_fiable": 51,
-     "meetings": 17,
+     "replies_non_fiable": 52,
+     "meetings": 18,
      "deals_ae": 20,
-     "engaged": 29,
+     "engaged": 30,
      "split": {
       "both": 8,
-      "meet_only": 9,
+      "meet_only": 10,
       "deal_only": 12,
-      "engaged": 29,
+      "engaged": 30,
       "deal_n8n": 16,
       "deal_manual": 4,
       "deal_only_manual": 0,
       "relanced": 125,
-      "engaged_v2": 21,
+      "engaged_v2": 22,
       "engaged_v1": 8,
       "marketing": 26,
-      "sales": 3,
+      "sales": 4,
       "non_attribuable": 0,
       "simule": 20,
-      "certain": 29,
+      "certain": 30,
       "attente": 0,
       "process": 2
      },
@@ -1769,7 +1775,7 @@
       {
        "owner_id": "650299108",
        "owner": "Mathieu d'Ornellas",
-       "meetings": 2
+       "meetings": 3
       },
       {
        "owner_id": "75453551",
@@ -1780,16 +1786,16 @@
     }
    ],
    "activation": {
-    "meet": 73,
+    "meet": 74,
     "deal": 68,
     "both": 32,
-    "meet_only": 41,
+    "meet_only": 42,
     "deal_only": 36,
-    "activated": 109,
+    "activated": 110,
     "deal_auto": 38,
     "deal_manual": 30,
     "deal_only_manual": 6,
-    "activated_v2": 85,
+    "activated_v2": 86,
     "activated_v1": 24,
     "relanced": 657,
     "process": 7
@@ -1818,19 +1824,19 @@
      "status": "TERMINE",
      "sent": 1728,
      "bounced": 2,
-     "opens": 505,
+     "opens": 506,
      "clicks": 40,
-     "opens_emails": 840,
+     "opens_emails": 842,
      "clicks_emails": 33,
      "opens_frozen": false,
-     "replies_non_fiable": 186,
-     "meetings": 49,
+     "replies_non_fiable": 187,
+     "meetings": 50,
      "deals_ae": 97,
      "engaged": 120,
      "split": {
-      "both": 26,
+      "both": 27,
       "meet_only": 23,
-      "deal_only": 71,
+      "deal_only": 70,
       "engaged": 120,
       "deal_n8n": 78,
       "deal_manual": 19,
@@ -1858,14 +1864,14 @@
        "order": 2,
        "subject": "Renégociation assurance emprunteur",
        "sent": 578,
-       "opens": 294,
+       "opens": 295,
        "clicks": 6
       },
       {
        "order": 3,
        "subject": "Dernière chance pour votre assurance emprunteur",
        "sent": 537,
-       "opens": 220,
+       "opens": 221,
        "clicks": 15
       }
      ],
@@ -1883,17 +1889,17 @@
       {
        "owner_id": "75453551",
        "owner": "Lilian Maudet",
-       "meetings": 23
+       "meetings": 24
       }
      ]
     }
    ],
    "activation": {
-    "meet": 49,
+    "meet": 50,
     "deal": 97,
-    "both": 26,
+    "both": 27,
     "meet_only": 23,
-    "deal_only": 71,
+    "deal_only": 70,
     "activated": 120,
     "deal_auto": 78,
     "deal_manual": 19,
